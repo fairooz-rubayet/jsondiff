@@ -1,6 +1,6 @@
 # jsondiff
 
-Structural diff for two JSON documents — nested objects/arrays, added /
+Structural diff for two JSON documents, nested objects/arrays, added /
 removed / changed / type-changed paths, in human or machine-readable form.
 Pure Python 3 standard library.
 
@@ -29,4 +29,4 @@ python -m unittest discover -s tests -v
 
 ## License
 
-MIT — see LICENSE.
+MIT, see LICENSE.

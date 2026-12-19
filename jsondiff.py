@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jsondiff — structural diff for two JSON documents.
+"""jsondiff, structural diff for two JSON documents.
 
 Usage:
     python jsondiff.py OLD.json NEW.json [--json] [--exit-code]
